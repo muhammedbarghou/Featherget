@@ -8,7 +8,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "dlm",
+        "title": "Featherget",
         "width": 1240,
         "height": 760,
         "minWidth": 900,
@@ -30,7 +30,7 @@
     "license": "MIT",
     "licenseFile": "../../LICENSE",
     "shortDescription": "Download manager",
-    "longDescription": "Downloads files with several connections at once, resumes them after a restart, and keeps a queue. With a window, the dlm command and a browser extension.",
+    "longDescription": "Downloads files with several connections at once, resumes them after a restart, and keeps a queue. With a Featherget window, the dlm command and a browser extension.",
     "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.png"],
     "linux": {
       "deb": {

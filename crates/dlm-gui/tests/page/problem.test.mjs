@@ -82,7 +82,7 @@ describe("problem", { concurrency: 4 }, () => {
   const cases = [
     [{ kind: "InTerminal" }, /run in a terminal/, null, null],
     [{ kind: "Unreadable", text: "state file problem: <b>x</b>" }, /^state file problem: <b>x<\/b>$/, null, null],
-    [{ kind: "OldDaemon", fix: { how: "Restart" } }, /older dlm is running/, "Restart", "restart_daemon"],
+    [{ kind: "OldDaemon", fix: { how: "Restart" } }, /older Featherget is running/, "Restart", "restart_daemon"],
     [{ kind: "OldDaemon", fix: { how: "UseThisDlm", instead_of: "/old/dlm" } }, /\/old\/dlm/, "Use the new dlm", "use_this_dlm"],
     [{ kind: "OldDaemon", fix: { how: "StopIt" } }, /pkill -f "dlm daemon"/, null, null],
     [{ kind: "OldDaemon", fix: { how: "EditService", file: "/x/dlm.service" } }, /change it there: \/x\/dlm\.service/, "Restart", "restart_daemon"],

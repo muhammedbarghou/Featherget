@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name={{name}}
+Name=Featherget
 GenericName=Download Manager
 Comment=Download files, pause and resume them
 Exec={{exec}}

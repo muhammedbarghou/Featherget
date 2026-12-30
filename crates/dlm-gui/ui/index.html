@@ -2,13 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>dlm</title>
+    <title>Featherget</title>
     <link rel="stylesheet" href="style.css" />
     <script src="theme.js"></script>
     <script type="module" src="main.js"></script>
   </head>
   <body>
     <svg id="icons" aria-hidden="true">
+      <defs>
+        <mask id="feather-cut">
+          <rect width="1024" height="1024" fill="#fff" stroke="none" />
+          <path d="M512 222 L512 676" fill="none" stroke="#000" stroke-width="34" stroke-linecap="round" />
+          <g fill="#000" stroke="none">
+            <path d="M700 330 L470 392 L700 410 Z" /><path d="M700 446 L462 508 L700 526 Z" /><path d="M665 562 L470 612 L665 638 Z" />
+            <path d="M324 330 L554 392 L324 410 Z" /><path d="M324 446 L562 508 L324 526 Z" /><path d="M359 562 L554 612 L359 638 Z" />
+          </g>
+        </mask>
+      </defs>
+      <symbol id="icon-feather" viewBox="0 0 1024 1024">
+        <g transform="rotate(-16 512 512)">
+          <path d="M512 165 C620 210 692 320 690 450 C688 560 610 660 534 724 L512 856 L490 724 C414 660 336 560 334 450 C332 320 404 210 512 165 Z" fill="currentColor" stroke="none" mask="url(#feather-cut)" />
+        </g>
+      </symbol>
       <symbol id="icon-down" viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
       <symbol id="icon-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol>
       <symbol id="icon-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
@@ -38,8 +53,8 @@
     <div class="window">
       <nav aria-label="Downloads">
         <div class="brand" data-tauri-drag-region>
-          <span class="logo"><svg aria-hidden="true"><use href="#icon-down" /></svg></span>
-          <div class="label" data-tauri-drag-region>dlm<small id="version"></small></div>
+          <span class="logo"><svg aria-hidden="true"><use href="#icon-feather" /></svg></span>
+          <div class="label" data-tauri-drag-region>Featherget<small id="version"></small></div>
         </div>
         <div class="filters">
           <button data-filter="All"><svg aria-hidden="true"><use href="#icon-list" /></svg><span class="label">All downloads</span><span class="count"></span></button>
@@ -128,7 +143,7 @@
             <h2>Browser</h2>
             <div class="option">
               <div>
-                <b>Downloads you click go to dlm</b>
+                <b>Downloads you click go to Featherget</b>
                 <small class="no-browser" hidden>No Brave, Chrome or Chromium found</small>
                 <div class="browsers"></div>
                 <small class="error" data-for="browsers" role="alert" hidden></small>
@@ -188,7 +203,7 @@
               </dl>
             </div>
             <div class="segments">
-              <small>dlm downloads this file in several parts at once.</small>
+              <small>Featherget downloads this file in several parts at once.</small>
               <div class="parts"></div>
             </div>
           </div>
@@ -213,7 +228,7 @@
           </div>
         <label>Parts<input name="parts" placeholder="Usual" autocomplete="off" spellcheck="false" type="number" min="1" max="16" /><small class="error" data-for="parts" role="alert" hidden></small></label>
         </div>
-        <label>SHA-256 checksum<input name="sha256" placeholder="Optional: dlm checks the finished file against it" autocomplete="off" spellcheck="false" /><small class="error" data-for="sha256" role="alert" hidden></small></label>
+        <label>SHA-256 checksum<input name="sha256" placeholder="Optional: Featherget checks the finished file against it" autocomplete="off" spellcheck="false" /><small class="error" data-for="sha256" role="alert" hidden></small></label>
         <div class="ends">
           <button type="button" class="outlined cancel">Cancel</button>
           <button class="primary">Add download</button>

@@ -225,6 +225,11 @@ nav {
   pointer-events: none;
 }
 
+.logo svg {
+  width: 21px;
+  height: 21px;
+}
+
 .filters {
   flex: 1;
   overflow-y: auto;

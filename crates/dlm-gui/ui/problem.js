@@ -4,7 +4,7 @@ import { call } from "./backend.js";
 
 const $ = (id) => document.getElementById(id);
 
-const OLD = "An older dlm is running: changed settings and today's total won't work.";
+const OLD = "An older Featherget is running: changed settings and today's total won't work.";
 
 /** What the bar says about each `Problem` from `daemon.rs`, and its button. */
 const BARS = {
@@ -18,7 +18,7 @@ const BARS = {
     text: "Downloads run in a terminal. They stop when it is closed, and changed settings apply after that.",
   }),
   Unreadable: ({ text }) => ({ text }),
-  NewerDaemon: () => ({ text: "dlm was updated. Close this window and open it again." }),
+  NewerDaemon: () => ({ text: "Featherget was updated. Close this window and open it again." }),
   OldDaemon: ({ fix }) => {
     if (fix.how === "Restart") {
       return { text: withFailure(OLD), button: "Restart", busy: "Restarting…", command: "restart_daemon" };
