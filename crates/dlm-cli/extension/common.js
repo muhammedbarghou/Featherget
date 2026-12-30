@@ -2,7 +2,7 @@
 
 export const HOST = "io.github.muhammedbarghou.dlm";
 
-export const NO_CONNECTION = "Your browser couldn't start dlm. Run `dlm browser install`.";
+export const NO_CONNECTION = "Your browser couldn't start Featherget. Run `dlm browser install`.";
 
 // Whether dlm is downloading `item`, or will by itself.
 export function isActive(item) {

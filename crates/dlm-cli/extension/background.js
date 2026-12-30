@@ -6,7 +6,7 @@ import { HOST, NO_CONNECTION, isActive } from "./common.js";
 // dlm answers within 10 seconds. After 15 the browser stops waiting for us.
 const ANSWER_TIMEOUT_MS = 13_000;
 
-const NO_ANSWER = "dlm didn't answer in time.";
+const NO_ANSWER = "Featherget didn't answer in time.";
 
 // The browser asks for the file name before it finishes a download, and waits
 // until `suggest` is called. That is the time dlm gets to take it.
