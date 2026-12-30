@@ -2,10 +2,10 @@
 
 <img src="crates/dlm-gui/icons/128x128.png" alt="" width="96">
 
-# dlm
+# Featherget
 
 **A small, fast download manager for Linux, written in Rust.**<br>
-For the terminal, with a window if you want one.
+The command is `dlm`. For the terminal, with a window if you want one.
 
 [![crates.io](https://img.shields.io/crates/v/dlm-cli?style=flat-square)](https://crates.io/crates/dlm-cli)
 [![CI](https://img.shields.io/github/actions/workflow/status/muhammedbarghou/DLM/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/muhammedbarghou/DLM/actions/workflows/ci.yml)
@@ -13,7 +13,7 @@ For the terminal, with a window if you want one.
 
 [Install](#install) • [Quick start](#quick-start) • [Commands](#commands) • [Background](#keep-downloading-in-the-background) • [Browser](#download-from-your-browser) • [Window](#the-window) • [Configuration](#configuration)
 
-![The dlm window with a list of downloads](docs/window.png)
+![The Featherget window with a list of downloads](docs/window.png)
 
 </div>
 
@@ -81,7 +81,7 @@ Paused. Progress saved. Run `dlm start` to resume.
 ```
 
 > [!TIP]
-> Put a URL in single quotes when it contains `&` or `?`, like `dlm get 'https://…?a=1&b=2'`. Otherwise the shell splits it at each `&`, and dlm only gets the first piece.
+> Put a URL in single quotes when it contains `&` or `?`, like `dlm get 'https://…?a=1&b=2'`. Otherwise the shell splits it at each `&`, and Featherget only gets the first piece.
 
 > [!NOTE]
 > `dlm get` can't resume. If it fails or you press Ctrl+C, the partial file is removed.
@@ -100,7 +100,7 @@ Paused. Progress saved. Run `dlm start` to resume.
 | `dlm clear` | Forget completed downloads. The files stay on disk. |
 | `dlm tui` | Open the [full-screen view](#full-screen-view). |
 | `dlm daemon` | [Keep downloading in the background](#keep-downloading-in-the-background). |
-| `dlm browser install\|remove\|status` | [Connect dlm to your browser](#download-from-your-browser). |
+| `dlm browser install\|remove\|status` | [Connect Featherget to your browser](#download-from-your-browser). |
 | `dlm config path` | Print where the config file lives. |
 
 Options for `get` and `add`:
@@ -188,10 +188,10 @@ systemctl --user enable --now dlm
 
 ## Download from your browser
 
-With the dlm extension, a click on a download in Brave, Chrome or Chromium goes to dlm. Files behind a login work too.
+With the Featherget extension, a click on a download in Brave, Chrome or Chromium goes to Featherget. Files behind a login work too.
 
 1. Set up [`dlm daemon`](#keep-downloading-in-the-background), so something is always there to download.
-2. Connect dlm to your browsers:
+2. Connect Featherget to your browsers:
 
    ```bash
    dlm browser install
@@ -204,18 +204,18 @@ The extension's button opens a panel with the whole queue. There you can pause, 
 > [!WARNING]
 > Browsers scan some downloads for malware and warn about dangerous ones. Files taken by the extension skip that, so open only files you trust.
 
-**After updating dlm:** restart the daemon with `systemctl --user restart dlm`, run `dlm browser install` again, and press Reload on the extension.
+**After updating Featherget:** restart the daemon with `systemctl --user restart dlm`, run `dlm browser install` again, and press Reload on the extension.
 
 **To remove it:** run `dlm browser remove`, then remove the extension in the browser.
 
 <details>
 <summary><b>What stays in your browser, and known limits</b></summary>
 
-Your browser keeps a download when dlm can't take it, and the panel says why. For example, dlm isn't running, or the site gives dlm a different file, as with some forms. It also keeps private windows, files a page makes itself, and downloads started by other extensions.
+Your browser keeps a download when Featherget can't take it, and the panel says why. For example, Featherget isn't running, or the site gives Featherget a different file, as with some forms. It also keeps private windows, files a page makes itself, and downloads started by other extensions.
 
-- **Links that work only once** may fail in dlm, because your browser has already used them. Usually the browser's own download then continues. If dlm was busy and had to queue the file, it fails later and you get a notification; click the link again.
+- **Links that work only once** may fail in Featherget, because your browser has already used them. Usually the browser's own download then continues. If Featherget was busy and had to queue the file, it fails later and you get a notification; click the link again.
 - **After a long pause,** a file behind a login may fail to continue, because its cookies expired. Remove it and click the link again.
-- **Forms:** if the site doesn't say how big the file is, dlm can't always tell that it got something else, such as the same report without your filters. Turn catching off for those.
+- **Forms:** if the site doesn't say how big the file is, Featherget can't always tell that it got something else, such as the same report without your filters. Turn catching off for those.
 - **"Save link as":** the file still goes to `download_dir`. Your browser asks the extension before it asks you for a folder.
 - **Browsers installed as Snap or Flatpak** aren't found.
 - **`dlm browser status`** shows which browsers are set up. It can't tell whether you loaded the extension.
@@ -224,7 +224,7 @@ Your browser keeps a download when dlm can't take it, and the panel says why. Fo
 
 ## The window
 
-Open **dlm** from your applications, or run `dlm-gui`. It shows the same queue as the terminal and the browser panel.
+Open **Featherget** from your applications, or run `dlm-gui`. It shows the same queue as the terminal and the browser panel.
 
 - **Add** a link at the top. The button next to it lets you choose the name, folder, parts and checksum first.
 - **Click a download** for its details and the progress of each part.
@@ -249,7 +249,7 @@ If you wrote the service file yourself in an unusual way, for example with `/usr
 
 ## Configuration
 
-`dlm` works without a config file. To change the defaults, create `~/.config/dlm/config.toml`. Every key is optional:
+Featherget works without a config file. To change the defaults, create `~/.config/dlm/config.toml`. Every key is optional:
 
 ```toml
 download_dir = "~/Downloads"   # where files go
@@ -265,7 +265,7 @@ parallel_downloads = 3         # queue items downloading at once, 1-8
 Command-line options override the config file. An unknown key or a value out of range is an error that names the key.
 
 <details>
-<summary><b>Where dlm keeps its files</b></summary>
+<summary><b>Where Featherget keeps its files</b></summary>
 
 | Path | What |
 |---|---|
@@ -276,7 +276,7 @@ Command-line options override the config file. An unknown key or a value out of 
 | `~/.local/share/dlm/daemon.log` | What the daemon said, if the window started it |
 | `~/.local/share/dlm/extension/` | The browser extension, written by `dlm browser install` |
 
-`dlm` follows the XDG base directory variables (`XDG_CONFIG_HOME`, `XDG_DATA_HOME`).
+Featherget follows the XDG base directory variables (`XDG_CONFIG_HOME`, `XDG_DATA_HOME`).
 
 </details>
 
@@ -296,9 +296,9 @@ Command-line options override the config file. An unknown key or a value out of 
 
 - HTTPS certificates are checked against your system's trusted certificates. This is never turned off.
 - File names from URLs and servers are cleaned up, so a server can't write outside the download folder.
-- `dlm` never runs downloaded files.
-- Only the dlm extension can start `dlm` from the browser. Websites and other extensions can't.
-- Before writing, `dlm` checks that the disk has room for the rest of the file, and stops with a clear message if it doesn't.
+- Featherget never runs downloaded files.
+- Only the Featherget extension can start `dlm` from the browser. Websites and other extensions can't.
+- Before writing, Featherget checks that the disk has room for the rest of the file, and stops with a clear message if it doesn't.
 
 ## Development
 
