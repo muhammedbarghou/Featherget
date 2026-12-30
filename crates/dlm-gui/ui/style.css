@@ -7,24 +7,24 @@
 /* The theme as given; only the variables this page uses. */
 :root {
   color-scheme: light;
-  --background: oklch(0.9842 0.0034 247.86);
-  --foreground: oklch(0.2795 0.0368 260.03);
+  --background: oklch(0.985 0.004 190);
+  --foreground: oklch(0.28 0.02 200);
   --card: oklch(1 0 0);
-  --primary: oklch(0.546 0.245 262.881);
+  --primary: oklch(0.52 0.095 190);
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.696 0.17 162.48);
-  --muted: oklch(0.9288 0.0126 255.51);
-  --muted-foreground: oklch(0.4455 0.0374 257.28);
-  --accent: oklch(0.7148 0.1257 215.22);
+  --secondary: oklch(0.62 0.13 150);
+  --muted: oklch(0.94 0.006 190);
+  --muted-foreground: oklch(0.47 0.02 200);
+  --accent: oklch(0.72 0.09 195);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.869 0.0198 252.89);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.7107 0.0351 256.79);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
+  --border: oklch(0.9 0.006 190);
+  --input: oklch(0.93 0.005 190);
+  --ring: oklch(0.52 0.095 190);
+  --sidebar: oklch(0.98 0.003 190);
+  --sidebar-foreground: oklch(0.25 0.015 200);
+  --sidebar-accent: oklch(0.95 0.006 190);
+  --sidebar-accent-foreground: oklch(0.22 0.015 200);
+  --sidebar-border: oklch(0.9 0.006 190);
   --radius: .625rem;
   --shadow-sm: 0 1px 3px 0 hsl(0 0% 0%/.1),0 1px 2px -1px hsl(0 0% 0%/.1);
   --warning: oklch(0.769 0.165 70);
@@ -32,24 +32,24 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --background: oklch(0.1995 0.0198 262.0232);
-  --foreground: oklch(0.9801 0.0096 252.8096);
-  --card: oklch(0.2417 0.0194 258.3564);
-  --primary: oklch(0.6854 0.1699 252.9926);
-  --primary-foreground: oklch(0.1995 0.0198 262.0232);
-  --secondary: oklch(0.7233 0.1657 159.2353);
-  --muted: oklch(0.2795 0.0204 260.609);
-  --muted-foreground: oklch(0.7005 0.0204 248.1197);
-  --accent: oklch(0.7748 0.1318 201.6395);
+  --background: oklch(0.21 0.012 200);
+  --foreground: oklch(0.96 0.006 185);
+  --card: oklch(0.25 0.012 200);
+  --primary: oklch(0.74 0.105 185);
+  --primary-foreground: oklch(0.2 0.02 200);
+  --secondary: oklch(0.72 0.13 150);
+  --muted: oklch(0.29 0.012 200);
+  --muted-foreground: oklch(0.72 0.015 195);
+  --accent: oklch(0.78 0.09 190);
   --destructive: oklch(0.5494 0.1993 25.1156);
-  --border: oklch(0.275 0 0);
-  --input: oklch(0.325 0 0);
-  --ring: oklch(0.556 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.275 0 0);
+  --border: oklch(0.32 0.012 200);
+  --input: oklch(0.34 0.012 200);
+  --ring: oklch(0.56 0.02 195);
+  --sidebar: oklch(0.22 0.012 200);
+  --sidebar-foreground: oklch(0.96 0.006 185);
+  --sidebar-accent: oklch(0.29 0.012 200);
+  --sidebar-accent-foreground: oklch(0.96 0.006 185);
+  --sidebar-border: oklch(0.32 0.012 200);
 }
 
 /* This page's names, all made from the theme. */
@@ -195,7 +195,7 @@ nav {
   display: flex;
   flex-direction: column;
   min-height: 0;
-  padding: 16px 12px;
+  padding: 20px 14px;
   color: var(--sidebar-foreground);
   background: var(--side);
   border-right: 1px solid var(--sidebar-border);
@@ -277,7 +277,7 @@ header {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 14px 12px 14px 20px;
+  padding: 16px 14px 16px 24px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -377,7 +377,7 @@ button:disabled {
 dialog {
   width: 480px;
   max-width: calc(100% - 40px);
-  padding: 20px;
+  padding: 24px;
   color: var(--text);
   background: var(--card);
   border: 1px solid var(--line);
@@ -385,12 +385,12 @@ dialog {
 }
 
 dialog::backdrop {
-  background: #0f172a80;
+  background: #07141480;
 }
 
 dialog form {
   display: grid;
-  gap: 14px;
+  gap: 18px;
 }
 
 dialog h1 {
@@ -501,15 +501,15 @@ label .error {
 main {
   flex: 1;
   min-width: 0;
-  padding: 18px 20px;
+  padding: 22px 24px;
   overflow-y: auto;
 }
 
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  margin-bottom: 16px;
+  gap: 16px;
+  margin-bottom: 20px;
 }
 
 .card,
@@ -524,7 +524,7 @@ main {
   display: flex;
   align-items: center;
   gap: 14px;
-  padding: 14px 16px;
+  padding: 16px 18px;
 }
 
 .card strong {
@@ -568,8 +568,8 @@ main {
   grid-template-columns: minmax(200px, 2.2fr) 124px minmax(150px, 1.5fr) 92px 96px 72px;
   align-items: center;
   gap: 14px;
-  min-height: 62px;
-  padding: 11px 16px;
+  min-height: 68px;
+  padding: 13px 18px;
   border-top: 1px solid var(--line);
 }
 
@@ -878,7 +878,7 @@ dd {
   display: none;
   flex: 1;
   min-width: 0;
-  padding: 18px 20px;
+  padding: 22px 24px;
   overflow-y: auto;
 }
 
