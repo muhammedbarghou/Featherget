@@ -26,8 +26,8 @@ const LIMIT: Duration = Duration::from_secs(10);
 /// looks for new items every second.
 const QUEUED_IS_ENOUGH: Duration = Duration::from_secs(3);
 
-const NOT_RUNNING: &str = "dlm isn't running. Start it with `dlm daemon`.";
-const DIFFERENT_FILE: &str = "The site gave dlm a different file than your browser.";
+const NOT_RUNNING: &str = "Featherget isn't running. Start it with `dlm daemon`.";
+const DIFFERENT_FILE: &str = "The site gave Featherget a different file than your browser.";
 const TOO_SLOW: &str = "The site didn't send dlm anything within 10 seconds.";
 
 /// Answers `offer`. If dlm can't take the download, or the browser closes the

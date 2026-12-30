@@ -97,7 +97,7 @@ pub fn read_message(input: &mut impl Read) -> Result<Option<Request>> {
     // serde's own error could quote the message, which may hold secrets.
     let request = serde_json::from_slice(&body)
         .ok()
-        .context("dlm doesn't understand this message; run `dlm browser install` again")?;
+        .context("Featherget doesn't understand this message; run `dlm browser install` again")?;
     Ok(Some(request))
 }
 

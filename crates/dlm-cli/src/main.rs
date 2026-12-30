@@ -10,7 +10,7 @@ use clap::{Args, Parser, Subcommand};
 use dlm_core::checksum::parse_sha256;
 use dlm_core::limit::parse_rate;
 
-/// A simple download manager for Linux.
+/// Featherget: a simple download manager for Linux.
 #[derive(Parser)]
 #[command(name = "dlm", version, about)]
 struct Cli {

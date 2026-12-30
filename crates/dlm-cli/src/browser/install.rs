@@ -39,14 +39,14 @@ pub fn run_install() -> Result<ExitCode> {
     let (config_dir, data_dir) = folders()?;
     let exe = std::env::current_exe().context("could not find where dlm is installed")?;
     let browsers = install(&config_dir, &data_dir, &exe)?;
-    println!("Connected dlm to: {}", browsers.join(", "));
+    println!("Connected Featherget to: {}", browsers.join(", "));
     println!(
         "
 Now add the extension, once per browser:
   1. Open brave://extensions (or chrome://extensions)
   2. Turn on \"Developer mode\"
   3. Choose \"Load unpacked\" and pick {}
-After updating dlm, restart its daemon (systemctl --user restart dlm), run this
+After updating Featherget, restart its daemon (systemctl --user restart dlm), run this
 command again and press Reload on the extension.",
         extension_dir(&data_dir).display()
     );
@@ -56,7 +56,7 @@ command again and press Reload on the extension.",
 pub fn run_remove() -> Result<ExitCode> {
     let (config_dir, data_dir) = folders()?;
     remove(&config_dir, &data_dir)?;
-    println!("Disconnected dlm from your browsers.");
+    println!("Disconnected Featherget from your browsers.");
     println!("Remove the extension itself in brave://extensions (or chrome://extensions).");
     Ok(ExitCode::SUCCESS)
 }
@@ -151,7 +151,7 @@ fn install(config_dir: &Path, data_dir: &Path, exe: &Path) -> Result<Vec<String>
     let exe = exe.to_str().context("dlm's own path isn't valid text")?;
     let connection = json!({
         "name": HOST_NAME,
-        "description": "dlm, a download manager",
+        "description": "Featherget, a download manager",
         "path": exe,
         "type": "stdio",
         // No other extension, and no website, may start dlm.
