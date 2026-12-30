@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <mask id="cut">
+      <rect width="1024" height="1024" fill="white"/>
+      <!-- shaft -->
+      <path d="M512 222 L512 676" fill="none" stroke="black" stroke-width="34" stroke-linecap="round"/>
+      <!-- barbs: three notches each side, slanted up -->
+      <g fill="black">
+        <path d="M700 330 L470 392 L700 410 Z"/>
+        <path d="M700 446 L462 508 L700 526 Z"/>
+        <path d="M665 562 L470 612 L665 638 Z"/>
+        <path d="M324 330 L554 392 L324 410 Z"/>
+        <path d="M324 446 L562 508 L324 526 Z"/>
+        <path d="M359 562 L554 612 L359 638 Z"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="#007a75"/>
+  <g transform="rotate(-16 512 512)">
+    <path d="M512 165 C620 210 692 320 690 450 C688 560 610 660 534 724 L512 856 L490 724 C414 660 336 560 334 450 C332 320 404 210 512 165 Z" fill="#ffffff" mask="url(#cut)"/>
+  </g>
+</svg>
