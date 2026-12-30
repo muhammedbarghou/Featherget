@@ -237,6 +237,8 @@ The window starts `dlm daemon` if nothing downloads the queue yet. Closing the w
 
 ### Coming from another installation
 
+Featherget is the new name of dlm. The command, config file and queue are unchanged, so your downloads and settings stay as they are.
+
 The package puts `dlm` into `/usr/bin`. Remove the old one, so you don't have two versions: run `cargo uninstall dlm-cli`, or delete `~/.local/bin/dlm` if you downloaded the binary. Then open the window:
 
 1. In **Settings**, "Start with the computer" may say that it points to a missing dlm. Press **Repair**.
@@ -329,7 +331,7 @@ scripts/build-deb.sh
 <details>
 <summary><b>Releasing a new version</b></summary>
 
-1. Bump `version` in `[workspace.package]` in `Cargo.toml`, and the `dlm-core` version on the dependency line in `crates/dlm-cli/Cargo.toml`, to the same new version.
+1. Bump `version` in `[workspace.package]` in `Cargo.toml`, and the `dlm-core` version on the dependency line in `crates/dlm-cli/Cargo.toml`, to the same new version. Run `cargo check` so `Cargo.lock` follows.
 2. Merge that change into `main`.
 3. Tag it and push the tag:
 
@@ -337,6 +339,6 @@ scripts/build-deb.sh
    git tag vX.Y.Z && git push origin vX.Y.Z
    ```
 
-The `release.yml` workflow then checks that the tag matches the version, runs the same checks as CI, publishes `dlm-core` and then `dlm-cli` to crates.io, builds the Linux binary and the `.deb`, and creates the GitHub Release.
+The `release.yml` workflow then checks that the tag matches the version, runs the same checks as CI, publishes `dlm-core` and then `dlm-cli` to crates.io, builds the Linux binary and the `.deb`, and creates the GitHub Release `Featherget X.Y.Z`.
 
 </details>

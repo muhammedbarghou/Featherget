@@ -5,7 +5,7 @@ edition.workspace = true
 license.workspace = true
 repository.workspace = true
 readme.workspace = true
-description = "Download engine behind dlm: resumable, segmented HTTP downloads with a queue, a speed limit and SHA-256 checks"
+description = "Download engine behind Featherget: resumable, segmented HTTP downloads with a queue, a speed limit and SHA-256 checks"
 keywords = ["download", "http", "resume", "segmented", "queue"]
 categories = ["network-programming"]
 

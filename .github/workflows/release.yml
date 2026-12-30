@@ -158,7 +158,7 @@ jobs:
           gh release create "$GITHUB_REF_NAME" dist/* \
             --repo "$GITHUB_REPOSITORY" \
             --verify-tag \
-            --title "dlm ${GITHUB_REF_NAME#v}" \
+            --title "Featherget ${GITHUB_REF_NAME#v}" \
             --generate-notes
         env:
           GH_TOKEN: ${{ github.token }}
